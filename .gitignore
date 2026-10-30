@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+backend/venv/
+.env
+
+# Model checkpoints & large binary files
+backend/checkpoints/*.pth
+backend/checkpoints/*.pt
+backend/checkpoints/*.safetensors
+backend/checkpoints/**/*.safetensors
+backend/checkpoints/*.bin
+backend/checkpoints/**/*.bin
+backend/checkpoints/*.tflite
+backend/checkpoints/*.onnx
+!backend/checkpoints/.gitkeep
+
+# Temp & debug files
+backend/temp/
+backend/static/
+backend/temp_crop.jpg
+
+# Documents & sensitive files
+*.pdf
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*/.DS_Store
+*/*/.DS_Store
+*/*/*/.DS_Store
+
