@@ -1,0 +1,8 @@
+{
+  "sample_rate": 16000,
+  "window_seconds": 4,
+  "fake_index": 0,
+  "real_index": 1,
+  "base_model": "MelodyMachine/Deepfake-audio-detection-V2",
+  "normalisation": "per-window zero mean / unit variance"
+}
